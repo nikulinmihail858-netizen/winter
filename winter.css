@@ -1,0 +1,147 @@
+h1{
+    color: darkgreen;
+    background-color: aqua;
+    font-size: 50px;
+    text-align: center;
+    padding: 30px;
+    text-shadow: 5px 5px 5px white;
+}
+p{
+    color: burlywood;
+    background-color: beige;
+    font-size: 30px;
+    text-shadow: 5px 5px 5px black;
+    width: fit-content;
+    margin-left: 20%;
+    padding: 30px;
+    border: 10px ridge indigo;
+    border-radius: 20px;
+    
+}
+div {
+    color: rgb(218, 136, 15);
+    background-color: antiquewhite;
+    font-size: 30px;
+    text-shadow: 5px 5px 5px color black ;
+    width: fit-content;padding-inline-end: 30px;
+    border: 10px groove skyblue;
+    border-radius: 20px;
+    padding: 30px;
+}
+#snow1{
+    position: absolute;
+    top: 50px;
+     left: 20%;
+     animation: fall 5s infinite;
+}
+#snow2{
+    position: absolute;
+    top: 50px;
+     left: 40%;
+     animation: fall 4s infinite;
+}
+#snow3{
+    position: absolute;
+    top: 50px;
+     left: 60%;
+     animation: fall 3s infinite;
+}
+#snow4{
+    position: absolute;
+    top: 50px;
+     left: 80%;
+     animation: fall 5s infinite;
+}
+@keyframes fall  {
+    from {
+        top:50px;
+        transform: rotate(0);
+        opacity: 1;
+
+
+    }
+    to{
+   top: 1000px;
+        transform: rotate(720deg);
+        opacity: 0
+    }
+}
+table{
+    padding: 20px;
+    border: 20px groove rgb(4, 63, 4);
+    margin: auto;
+}
+td{
+    padding: 10px;
+    border: 10px solid green;
+    border-radius: 50%;
+    text-align: center;
+    transition: 0.5s;
+}
+caption{
+    font-size: 30px;
+    color: bisque;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+td:hover{
+    background-color: aquamarine;
+    cursor: pointer;
+}
+#gal{text-align: center;
+    margin-top: 50px;
+    padding: 50px;
+    background-color: aqua;
+}
+#gal img { border: 15px double indigo;
+    margin-right: 20px;
+    width: 20%;
+    height: 500px;
+    object-fit: coverss;
+    transition: 0.5s;
+}
+#gal img:hover {
+    transform: scale(1.2);
+}
+#film {
+    padding: 50px;
+    text-align: center;
+
+}
+#film video {
+    width: 70%;
+    height: 500px;
+    object-fit: cover; 
+    outline: 30px dashed green;
+    animation: play 5s infinite alternate;
+}
+#music {
+    padding: 50px ;
+    text-align: center;
+    background-color: green;
+}
+#music audio {
+    outline: 20px dotted dodgerblue;
+    border-radius: 30px; 
+}
+@keyframes play {
+    from{outline-width: 30px;}
+    to {outline-width: 5px;}
+}
+#links {
+    padding: 50px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+
+}
+#links a {
+    color: green;
+    text-decoration: none;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+a:hover {
+    background-color: aqua;
+}
